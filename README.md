@@ -112,6 +112,13 @@ Branchline experiment, documented in [CONTRACTS.md](CONTRACTS.md) and
 [BOOK-RULES.md](BOOK-RULES.md). They are separate from the Floor protocol and
 are not required to issue or check a stamp.
 
-Repository-wide licensing remains unresolved. The scoped Apache-2.0 notice
-for one retained ancestry document applies only as described in
-[that notice](genesis/preparation-v1/sources/four-prompts.license.md).
+## Licence
+
+The first-party specification, implementation and supporting project material
+identified in [licence coverage](LICENSE-SCOPE.md) are licensed under the
+[Apache License 2.0](LICENSE), adopted October 5, 2026 by Christopher Daniel Pang
+personally. See [NOTICE](NOTICE) for attribution and the
+[adoption record](licensing/adoption-2026-10-05.json) for the reviewed scope.
+
+Retained records under `genesis/` remain under their existing separate notices,
+including the [scoped ancestry-document licence](genesis/preparation-v1/sources/four-prompts.license.md).
