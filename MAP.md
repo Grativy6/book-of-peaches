@@ -1,0 +1,13 @@
+# Book of PEACHES map
+
+[Read the introduction](README.md) · [Try the shared experiment in CLEAN](https://github.com/Grativy6/clean-peaches#did-anyone-check-17-twice)
+
+| Route | What it holds |
+| --- | --- |
+| [Two signatures on 17](vectors/seventeen/README.md) · [Test](tests/test_seventeen.py) | 17 December 2026. At Chris Pang's request, Hearthline added two synthetic declarations of the same four decisions. Both verify. The copied report defeats one decision. |
+| [Floor v1](FLOOR.md) · [Checker](peaches_book/floor.py) | The frozen format and the independent read-only verification code. |
+| [Founding records](genesis/signed-v1/README.md) · [Publication](genesis/publication-v1/README.md) | The retained records have their own provenance and notices. |
+
+## Unresolved
+
+Valid signatures alone cannot establish how the desks obtained their answers. The example with a missing source stays open.

@@ -13,6 +13,14 @@ registering with the Book or relying on a central stamper.
 
 PEACHES is intended to provide a minimal envelope whose contents can be checked without trust, and whose meaning cannot.
 
+## Did anyone check 17 twice?
+
+Two reviewers signed the same answer sheet. Both signatures verify under different keys. One of the four judgments is wrong.
+
+[Start the experiment in CLEAN PEACHES](https://github.com/Grativy6/clean-peaches#did-anyone-check-17-twice) and follow the reports. Here in the Book, [check the two synthetic stamps](vectors/seventeen/README.md) and the exact file they name. Then [replay all three projects in Lean PEACHES](https://github.com/Grativy6/lean-peaches/blob/main/interop/SEVENTEEN.md).
+
+The two signatures preserve what the reviewers said. The source paths tell us whether the second desk checked for itself. [Project map](MAP.md)
+
 ## Why it exists
 
 A useful provenance record lets someone inspect what was declared and how it
