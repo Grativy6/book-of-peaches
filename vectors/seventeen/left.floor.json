@@ -1,0 +1,22 @@
+{
+  "claimed_at": "2000-01-01T00:00:00Z",
+  "declaration": {
+    "bytes": "eyJhcnRpZmFjdCI6InNoYTI1Njo1MzVmYjUzMDk2Y2IwZjdiZDgxM2Y4OGFiMTYxYTM4MjMwMTI4MjA4YmE4MWFiN2JmMDNjZWQ0N2ZkMDcxNjBiIiwiY2xhaW0iOiJEbyB0aGUgdHdvIHJlcG9ydHMgZG9jdW1lbnQgYSBzZWNvbmQgbWF0Y2hpbmcgY2hlY2s_IiwiZGVjaXNpb25zIjp7ImNvcHkiOiJ5ZXMiLCJkaXNzZW50Ijoibm8iLCJmcmVzaCI6InllcyIsIm1pc3NpbmciOiJvcGVuIn0sInBlcm1pc3Npb25zIjp7fSwicHJvZmlsZSI6ImNsZWFuLXBlYWNoZXMud29ya2luZy10ZXJtcy8xIiwidGFzayI6IkNsYXNzaWZ5IGVhY2ggY2FzZSBpbiB0aGUgc3ludGhldGljIGV4cGVyaW1lbnQgYWJvdXQgMTcuIn0",
+    "media_type": "application/json",
+    "sha256": "sha256:37d2dc4608de420e4dbb9be019e23c4fd91a223fb153eba44d24683074202dbc"
+  },
+  "floor": "peaches.floor/1",
+  "issuer": {
+    "issuer_id": "peaches:issuer:v1:57353f09d8f5e7ed61746250f028884a7017fc963c59e12437a87a2e5a7e63cb",
+    "key_type": "Ed25519",
+    "public_key": "cpPk7IsSRxUl0nCEo22PyfKXqeihknOS7N9pub2eoYI"
+  },
+  "nonce": "4Fj48g4D5mWR0QrO_IZD3Z_xkguE13Z36wlitBVkusA",
+  "rubric_id": null,
+  "schema": "peaches.floor.stamp/1",
+  "signature": {
+    "suite": "Ed25519",
+    "value": "JRMEynVh3hYbfzBVbTGVN8tObqf0nQrxT2uhcencdrJtcoye_uM41mMHRfp7t_mOhdshT6Re1orzsmeM2R6OCQ"
+  },
+  "stamp_id": "peaches:stamp:v1:c8b128e38a33ab5e48de82af742ba8f265649b154cb434382a6c26715103480d"
+}

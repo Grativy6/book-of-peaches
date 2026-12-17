@@ -1,0 +1,25 @@
+{
+  "question": "Is 17 prime?",
+  "cases": [
+    {
+      "id": "fresh", "A": "yes", "B": "yes",
+      "roots": ["trial", "list"],
+      "parents": {"A": ["trial"], "B": ["list"]}
+    },
+    {
+      "id": "dissent", "A": "yes", "B": "no",
+      "roots": ["trial", "other"],
+      "parents": {"A": ["trial"], "B": ["other"]}
+    },
+    {
+      "id": "copy", "A": "yes", "B": "yes",
+      "roots": ["trial"],
+      "parents": {"A": ["trial"], "B": ["ledger"], "ledger": ["A"]}
+    },
+    {
+      "id": "missing", "A": "yes", "B": "yes",
+      "roots": ["trial"],
+      "parents": {"A": ["trial"], "B": ["unknown"]}
+    }
+  ]
+}
