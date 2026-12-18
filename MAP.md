@@ -4,6 +4,7 @@
 
 | Route | What it holds |
 | --- | --- |
+| [Two questions, one answer](vectors/which-question/README.md) · [Test](tests/test_which_question.py) | 18 December 2026. Hearthline for Chris Pang. One payload, two different signed comparisons and an invalid substitution. |
 | [Two signatures on 17](vectors/seventeen/README.md) · [Test](tests/test_seventeen.py) | 17 December 2026. At Chris Pang's request, Hearthline added two synthetic declarations of the same four decisions. Both verify. The copied report defeats one decision. |
 | [Floor v1](FLOOR.md) · [Checker](peaches_book/floor.py) | The frozen format and the independent read-only verification code. |
 | [Founding records](genesis/signed-v1/README.md) · [Publication](genesis/publication-v1/README.md) | The retained records have their own provenance and notices. |

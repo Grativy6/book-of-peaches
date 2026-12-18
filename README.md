@@ -21,6 +21,10 @@ Two reviewers signed the same answer sheet. Both signatures verify under differe
 
 The two signatures preserve what the reviewers said. The source paths tell us whether the second desk checked for itself. [Project map](MAP.md)
 
+## Which question was asked?
+
+Two experiments return the same eight numbers, down to the last square of **765**. [Verify both declarations](vectors/which-question/README.md) to see which question each one names. The records share a single synthetic issuer and grant no permissions.
+
 ## Why it exists
 
 A useful provenance record lets someone inspect what was declared and how it
