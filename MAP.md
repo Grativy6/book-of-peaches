@@ -4,7 +4,7 @@
 
 | Route | What it holds |
 | --- | --- |
-| [Train a small local writer](vectors/local-training/README.md) · [Run card](vectors/local-training/RUN-CARD.md) · [Tests](tests/test_local_training.py) | 20 December 2026. At Chris Pang’s request, Hearthline added a public CPU exercise, a reusable record and an exact signed plan for fictional radio traffic. |
+| [Train a small local writer](vectors/local-training/README.md) · [Tanshell run card](vectors/local-training/RUN-CARD.md) · [Tests](tests/test_local_training.py) | 20–21 December 2026. Hearthline for Chris Pang. CPU exercise, signed radio plan and Chris’s distinction between a fresh start and inherited weights. |
 | [Two questions, one answer](vectors/which-question/README.md) · [Test](tests/test_which_question.py) | 18 December 2026. Hearthline for Chris Pang. One payload, two different signed comparisons and an invalid substitution. |
 | [Two signatures on 17](vectors/seventeen/README.md) · [Test](tests/test_seventeen.py) | 17 December 2026. At Chris Pang's request, Hearthline added two synthetic declarations of the same four decisions. Both verify. The copied report defeats one decision. |
 | [Floor v1](FLOOR.md) · [Checker](peaches_book/floor.py) | The frozen format and the independent read-only verification code. |
