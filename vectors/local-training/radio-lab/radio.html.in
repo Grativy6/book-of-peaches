@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>400 on the air · Book of PEACHES</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#123c38;--muted:#415e59;--green:#006652;--red:#96421e;--warm:#f8f4eb}
+body{margin:0;background:var(--warm);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:22px clamp(15px,4vw,54px) 38px}
+h1,h2,h3{font:400 33px/1.07 Georgia,serif;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(48px,6vw,76px)}h1 i{color:var(--red)}
+h2{font-size:clamp(28px,3.4vw,39px)}h3{font-size:26px}
+a{color:var(--green);text-underline-offset:4px}
+.top,.buttons,.row,.ends,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.top{padding-bottom:17px;border-bottom:1px solid #c4d2c6}.top strong{display:flex;gap:10px;align-items:center}
+.top svg{width:39px;height:33px}header{padding:27px 0 15px}
+p{color:var(--muted);margin:10px 0;max-width:80ch}
+header p{font-size:18px}
+small,.label{font-size:12px;text-transform:uppercase;font-weight:750;letter-spacing:.1em}
+button,select{font:600 14px/1.2 system-ui,sans-serif;border-radius:24px;padding:10px 15px;color:var(--green);background:#fffdf6;border:1px solid #a3b9aa;cursor:pointer}
+button:hover{border-color:#203f2e}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #d88337;outline-offset:3px}
+.buttons{justify-content:flex-start;gap:7px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.tabs button{padding:11px 17px}
+.paper{background:#fffef9;border:1px solid #cfd8ce;border-radius:18px;padding:clamp(16px,3vw,28px);margin:17px 0}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.score{border-radius:16px;background:#e1eee4;padding:19px}.score+.score{background:#f9e0c4}
+.score b{font:clamp(38px,5vw,55px)/1.3 Georgia,serif;display:block;font-variant-numeric:lining-nums tabular-nums}
+.score strong{font-size:16px}
+.track{width:100%;display:flex;margin:17px 0;gap:2px}.track div{min-height:28px;border-radius:5px}
+.shares{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.shares strong{display:block;font-size:28px;font-weight:550;font-variant-numeric:tabular-nums}.shares span{font-weight:640}
+.mini{display:inline-block;width:12px;height:12px;margin-right:5px;border-radius:3px}
+.note{font-size:14px}.result{padding:14px 17px;border-left:4px solid #de8345;background:#fff1db;color:#673e23;border-radius:3px}
+#gridBox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);gap:clamp(16px,3.7vw,44px);margin-top:16px;align-items:start}
+#heat{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:2px;margin:8px 0}
+#heat button{border-radius:3px;width:100%;aspect-ratio:1/1;border:none;padding:0;position:relative}
+#heat button[aria-pressed=true],#heat button:hover,#heat button:focus-visible{outline:2px solid #122a28;box-shadow:inset 0 0 0 2px white;z-index:1}
+#heat button.hot{box-shadow:inset 0 0 0 1px #18392e90}
+.ends{font-size:13px;color:var(--muted)}
+.radio{background:#0b3737;border:1px solid #0c3634;padding:clamp(15px,2.2vw,24px);border-radius:17px;color:#fff8e7;min-width:0}
+.radio select{border:none;background:#fffcef;color:#164e44;padding:8px 13px;margin-left:5px;font-size:15px}
+.radio p{color:#d0e7df}.radio .row{margin:7px 0 14px}.radio small{color:#b6e6cf}.tune{font:600 clamp(20px,3vw,28px)/1.2 system-ui;font-variant-numeric:tabular-nums}
+#call{font:20px/1.45 Georgia,serif;color:#fff8e7;min-height:100px;overflow-wrap:anywhere;border-top:1px solid #50736c;padding:12px 0 4px}
+#promptText{color:#ffba84}#token{font:600 14px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.radio button{background:transparent;color:#e5f7e9;border-color:#6d9c88}.radio button[aria-pressed=true]{background:#ffc18b;color:#183832;border-color:#ffc18b}
+#seeds,#orders{min-width:74px}#matrix h3{margin-bottom:12px}.paper p + .buttons{margin:14px 0}
+#reveal{font-weight:600}footer{border-top:1px solid #c4d2c6;padding:16px 0;font-size:14px}
+@media(max-width:800px){#gridBox{grid-template-columns:1fr}.radio{margin-top:4px}.tune{font-size:25px}}
+@media(max-width:590px){.pair{grid-template-columns:1fr}.shares{gap:5px}.shares strong{font-size:22px}.shares span{font-size:13px}.tabs button{font-size:13px;padding:10px}.score{padding:14px}.mini{width:9px;height:9px}.top small{font-size:10px}#heat{gap:1px}.radio label{font-size:14px}.radio select{margin-left:2px;padding:7px 10px}#seeds,#orders{min-width:58px}.paper{padding:14px}}
+@media(max-width:389px){.shares{grid-template-columns:1fr}.shares div{display:flex;align-items:center;justify-content:space-between}}
+</style>
+<main>
+<div class="top"><strong><svg viewBox="0 0 46 38" aria-hidden="true"><path d="M6 11L38 2" stroke="#174f45" stroke-width="2.5" stroke-linecap="round"/><rect x="2" y="10" width="42" height="26" rx="6" fill="#155550"/><circle cx="14" cy="23" r="8" fill="#f6b07d"/><circle cx="14" cy="23" r="4" fill="#9b421e"/><path d="M27 18H38 M27 23H38 M27 28H38" stroke="#e9eecf" stroke-width="2"/></svg>Book of PEACHES</strong><small>Radio lab · Recorded runs</small></div>
+<header><h1>400 <i>on the air</i></h1>
+<p>Give a tiny writer a different starting point. Or keep the start and shuffle the lessons. Which change makes two writers disagree more often?</p></header>
+<div class="tabs" role="group" aria-label="Choose an experiment"><button data-view="starts">1 · Change the start</button><button data-view="orders">2 · Shuffle lessons</button><button data-view="cross">3 · Cross all 400</button></div>
+<section class="paper">
+<div class="row"><h2 id="question"></h2><span class="label" id="tag"></span></div>
+<p id="recipe"></p>
+<div id="single">
+<div class="buttons"><button data-weight="all">Every position</button><button data-weight="distinct">Each context once</button><button data-weight="tie">Exact tie</button></div>
+<div class="pair">
+<div class="score"><strong>Different starts · Order 1</strong><b id="seedRate"></b><span id="seedCount"></span></div>
+<div class="score"><strong>Different orders · Start 19</strong><b id="orderRate"></b><span id="orderCount"></span></div>
+</div><p id="meaning" class="result" role="status"></p>
+</div>
+<div id="full" hidden>
+<div class="buttons"><button data-group="all">All positions</button><button data-group="distinct">Distinct contexts</button><button data-group="many">Familiar ambiguities</button><button data-group="new">Unseen contexts</button></div>
+<div class="track" id="track" aria-hidden="true"></div><div class="shares" id="shares"></div>
+<p id="shareText"></p><p class="result" id="more"></p>
+</div>
+</section>
+<section class="paper" id="matrix">
+<div class="row"><h2>Choose a writer</h2><span class="label" id="selection"></span></div>
+<p>Each row uses one starting seed. Each column uses one lesson schedule. Darker teal means lower test cost. Select a square or use the arrow keys to move. The outlined row or column shows the selected experiment.</p>
+<div id="gridBox">
+<div>
+<div class="ends"><span>Schedule 1</span><span>Schedule 20 →</span></div>
+<div id="heat" role="group" aria-label="Test cost for 400 writers"></div>
+<div class="ends"><span>↓ Seeds 1–20</span><span id="range"></span></div>
+<p id="reveal"></p><p class="note">BPC means bits per text character. All four end predictions contribute to the cost. The denominator is 122 text characters.</p>
+</div>
+<div class="radio">
+<div class="row"><label>Seed<select id="seeds"></select></label><label>Order<select id="orders"></select></label></div>
+<div class="row"><span class="tune" id="cost"></span><strong id="right"></strong></div>
+<div class="row"><small>Same opening</small><select id="opening" aria-label="Starting text"></select></div>
+<div class="buttons"><button data-rule="greedy">Most likely</button><button data-rule="matched">Same random draws</button></div>
+<p id="call"><span id="promptText"></span><span id="completion"></span></p>
+<p class="note">Orange text is the prompt. The rest is this writer’s recorded continuation, capped at 120 characters. Scoring uses the real preceding text on the held-out messages.</p>
+<p id="token"></p>
+</div></div>
+<div class="row"><b>Which checkpoint?</b><div class="buttons"><button data-stage="final">Pass 12</button><button data-stage="selected">Best development pass</button></div></div>
+<p class="note" id="age"></p>
+</section>
+<footer><a href="README.md">Read the method</a><a href="MAP.md">Check the experiment</a><a href="../RUN-CARD.md">Blank Tanshell card</a><span>32 invented messages · Offline</span></footer>
+</main>
+<script>
+const lab=@@RECORDS@@
+const $=id=>document.getElementById(id),say=(id,v)=>$(id).textContent=v
+const choose=(k,v)=>document.querySelectorAll('[data-'+k+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[k]===v)))
+const pct=x=>(100*x).toFixed(2)+'%', fmt=x=>x.toLocaleString('en-US')
+let view='starts',weight='all',section='all',stage='final',rule='greedy',cellIndex=360
+function showCounts(){
+ const cross=view==='cross'
+ $('full').hidden=!cross;$('single').hidden=cross
+ choose('view',view);choose('stage',stage);choose('weight',weight);choose('group',section)
+ const data=lab.stages[stage]
+ say('tag',stage==='final'?'12 passes each':'Selected by development cost')
+ say('question',cross?'What varies in the full grid?':view==='starts'?'Twenty starts, one schedule':'One start, twenty schedules')
+ say('recipe',cross?'The bars divide variation in the top character among starts, schedules and how they interact. Each group fixes the positions being counted.':(view==='starts'?'Column one holds every lesson in place.':'Row nineteen starts with identical weights.')+' Compare all 190 pairs in each group of twenty. Each decision sees only the preceding five symbols.')
+ if(!cross){
+   const stats=data.groups,all=stats.all,unique=stats.distinct
+   $('single').querySelector('[data-weight=tie]').hidden=stage!=='final'
+   const p=weight==='tie'?65:weight==='distinct'?0:1,d=weight==='tie'?342:1
+   const denom=190*(86*d+40*p)
+   for(const [i,name] of ['seed','order'].entries()){
+      const matched=unique[i]*d+(all[i]-unique[i])*p
+      say(name+'Rate',pct(matched/denom))
+      say(name+'Count',fmt(matched)+' / '+fmt(denom)+(weight==='tie'?' weighted matches':' matches'))
+   }
+   say('meaning',weight==='tie'?'Both rates coincide when each repeat counts 65/342 as much as a first appearance.':(weight==='all'?'All 126 decisions count. ':'Each of the 86 different five-symbol contexts counts once. ')+(stats[weight][0]>stats[weight][1]?'The writers with different starts agree more often.':'The writers with different orders agree more often.')+' The predictions stay fixed when you change the counting rule.')
+ }else{
+   const item=data.slices[section],shares=item.choices.shares
+   $('track').replaceChildren();$('shares').replaceChildren()
+   const colors=['#117265','#e4874b','#79709f']
+   for(const [i,term] of ['Start','Order','Interaction'].entries()){
+     const block=document.createElement('div');block.style.flex=shares[i];block.style.background=colors[i];$('track').append(block)
+     const box=document.createElement('div'),title=document.createElement('span'),key=document.createElement('i'),amount=document.createElement('strong')
+     key.className='mini';key.style.background=colors[i];title.append(key,term);amount.textContent=pct(shares[i]);box.append(title,amount);$('shares').append(box)
+   }
+   const a=item.paired.vary_start,b=item.paired.vary_order
+   say('shareText',item.n+' decisions. With the schedule fixed, pairs agree '+pct(a.rate)+' of the time. With the start fixed, they agree '+pct(b.rate)+' of the time.')
+   const diff=b.agree-a.agree
+   say('more',section==='new'?'Of the '+fmt(diff)+' net extra matches when varying the order, '+fmt(b.wrong-a.wrong)+' are shared misses and '+fmt(b.both-a.both)+' are shared hits.':item.unanimous+' unanimous positions. '+(item.unanimous-item.consensus_correct)+' are unanimous misses. Agreement and accuracy answer different questions.')
+ }
+}
+function individual(){
+ const i=Math.floor(cellIndex/20),j=cellIndex%20,s=lab.stages[stage]
+ $('seeds').value=i;$('orders').value=j
+ say('selection','Start '+(i+1)+' · Schedule '+(j+1))
+ say('cost',s.grid[i][j].toFixed(5)+' BPC');say('right',s.hits[i][j]+' / 126 correct')
+ const k=Number($('opening').value)
+ say('promptText',lab.prompts[k]);say('completion',s.samples[k][rule][cellIndex]||'[end]')
+ say('age',stage==='final'?'Every writer received 9,660 updates. Its development checkpoint was pass '+lab.epochs[cellIndex]+'.':'This writer’s earliest minimum development cost was at pass '+lab.epochs[cellIndex]+'. The chosen ages can differ across writers.')
+ say('token','Seed '+(i+1)+'   /   Shuffle base '+(19+12*j)+'   /   Pass '+(stage==='final'?12:lab.epochs[cellIndex]))
+ choose('rule',rule)
+ const v=s.grid.flat(),lo=Math.min(...v),hi=Math.max(...v)
+ say('range',lo.toFixed(3)+' – '+hi.toFixed(3)+' BPC')
+ const fixed=view==='starts'?j===0:view==='orders'?i===18:true
+ say('reveal',fixed?(view==='cross'?s.reversals+' of 190 schedule pairs reverse their cost ranking across starting seeds.':'This square belongs to the highlighted control group.'):'This writer is outside the highlighted control. The comparison above stays fixed.')
+ for(const [idx,el] of Array.from($('heat').children).entries()){
+   const x=Math.floor(idx/20),y=idx%20,selected=idx===cellIndex
+   const hot=view==='starts'?y===0:view==='orders'?x===18:false
+   el.style.backgroundColor='hsl(166 40% '+(27+62*(v[idx]-lo)/(hi-lo))+'%)'
+   el.style.opacity=view==='cross'||hot||selected?'1':'.4';el.classList.toggle('hot',hot)
+   el.setAttribute('aria-pressed',String(selected));el.tabIndex=selected?0:-1
+   el.title='Seed '+(x+1)+', order '+(y+1)+', '+v[idx].toFixed(5)+' BPC'
+   el.setAttribute('aria-label',el.title)
+ }
+}
+for(let i=0;i<20;i++)for(const k of ['seeds','orders'])$(k).add(new Option(String(i+1),String(i)))
+lab.prompts.forEach((v,i)=>$('opening').add(new Option(v,String(i))))
+for(let k=0;k<400;k++){
+ const el=document.createElement('button')
+ el.onclick=()=>{cellIndex=k;individual()}
+ el.onkeydown=e=>{
+   let x=Math.floor(k/20),y=k%20
+   if(e.key==='ArrowLeft')y--;else if(e.key==='ArrowRight')y++;else if(e.key==='ArrowDown')x++;else if(e.key==='ArrowUp')x--;else return
+   e.preventDefault()
+   if(x>=0&&x<20&&y>=0&&y<20){cellIndex=x*20+y;individual();$('heat').children[cellIndex].focus()}
+ }
+ $('heat').append(el)
+}
+for(const key of ['seeds','orders','opening'])$(key).onchange=()=>{cellIndex=Number($('seeds').value)*20+Number($('orders').value);individual()}
+for(const b of document.querySelectorAll('[data-view],[data-weight],[data-rule],[data-stage],[data-group]'))b.onclick=()=>{
+ const a=b.dataset
+ if(a.view){view=a.view;if(view==='starts')cellIndex=Math.floor(cellIndex/20)*20;if(view==='orders')cellIndex=360+cellIndex%20}
+ if(a.rule)rule=a.rule
+ if(a.weight)weight=a.weight
+ if(a.group)section=a.group
+ if(a.stage){stage=a.stage;if(stage!=='final'&&weight==='tie')weight='all'}
+ showCounts();individual()
+}
+showCounts();individual()
+</script>
+</html>

@@ -29,6 +29,8 @@ Two experiments return the same eight numbers, down to the last square of **765*
 
 [Train a small local model from scratch](vectors/local-training/README.md) with Python alone. Use the [blank run card](vectors/local-training/RUN-CARD.md) to record what you want to learn before training. Then compare the chosen model with a baseline and check exactly which plan the synthetic issuer signed.
 
+[Put 400 radio writers on the air](vectors/local-training/radio-lab/README.md). Change just the starting weights, just the lesson order, then cross all twenty of each. An [offline experiment](vectors/local-training/radio-lab/index.html) shows how two groups can swap places without changing a single prediction.
+
 ## Why it exists
 
 A useful provenance record lets someone inspect what was declared and how it

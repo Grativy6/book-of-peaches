@@ -8,6 +8,8 @@ Try it on a CPU with **Python 3.11 or newer**. The lesson needs only the standar
 
 This is an optional worked example for the Book. Its local files are ordinary unsigned JSON. The separate [signed example](radio-plan.floor.json) uses the existing Floor v1 format.
 
+Once you have one writer, [compare twenty starts and twenty lesson schedules](radio-lab/README.md). The [offline radio lab](radio-lab/index.html) lets you choose any of 400 fits and see how often two writers agree on the wrong answer.
+
 ## Run it in a few minutes
 
 From the repository root, use an unused output directory on a local filesystem that supports hard links. Replace `python` with `python3` or `py -3.12` if appropriate. The example puts the run beside the checkout.
