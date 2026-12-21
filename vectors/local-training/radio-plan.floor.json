@@ -1,0 +1,22 @@
+{
+  "claimed_at": "2000-01-01T00:00:00Z",
+  "declaration": {
+    "bytes": "eyJkYXRhX3NoYTI1NiI6ImExYmMwZWZiODI4MDVkODA0OGE4M2EzN2Q4MDQxNTY4NGM4OWZhYTE5NjU0ZTgwNjVmNTFlZTg5NzIwMTFlYWEiLCJlcG9jaHMiOjEyLCJmb3JtYXQiOiJsb2NhbC1jaGFyYWN0ZXItZXhwZXJpbWVudC8xIiwibGVhcm5pbmdfcmF0ZSI6IjAuMDQiLCJtZXRyaWMiOiJ0b3RhbCBiaXRzIGluY2x1ZGluZyBlbmQgdGFyZ2V0cyBkaXZpZGVkIGJ5IHRleHQgY2hhcmFjdGVycyIsInF1ZXN0aW9uIjoiRG9lcyB0aGUgc2VsZWN0ZWQgbmV0d29yayBiZWF0IHRoZSBhZGQtb25lIHVuaWdyYW0gb24gdGVzdCBCUEM_Iiwic2VlZCI6MTksInNlbGVjdGlvbiI6Imxvd2VzdCBkZXZlbG9wbWVudCBCUEMsIGVhcmxpZXN0IHRpZSIsInNwbGl0cyI6eyJkZXYiOnsiY2hhcmFjdGVycyI6MTMzLCJncm91cHMiOjIsInJvd3MiOjR9LCJ0ZXN0Ijp7ImNoYXJhY3RlcnMiOjEyMiwiZ3JvdXBzIjoyLCJyb3dzIjo0fSwidHJhaW4iOnsiY2hhcmFjdGVycyI6NzgxLCJncm91cHMiOjEyLCJyb3dzIjoyNH19LCJzeW1ib2xzX2luY2x1ZGluZ19ib3VuZGFyeSI6MjIsInRyYWluZXJfc2hhMjU2IjoiYmUyMWRmNWY4N2U1YjkyYzNlN2VmY2E0ZjcwOWE3Njk0ZDZmZmI1NDUwZDdiMTY4YmY1MzAyZGRkYjIyNWI2MCIsIndpZHRoIjoyNCwid2luZG93Ijo1fQo",
+    "media_type": "application/json",
+    "sha256": "sha256:97239a7141e7a650f2914fbf811bc3012cbb609e404f660b32aea098b5c4f488"
+  },
+  "floor": "peaches.floor/1",
+  "issuer": {
+    "issuer_id": "peaches:issuer:v1:96f65b1b37bd9907b4197ca67ab95bc8d1837af06890082b85eeb2e7ce1be869",
+    "key_type": "Ed25519",
+    "public_key": "QgtfpAWkUEeDSklahTyfuAGAMJGwEL4gmo1k_Y3olp8"
+  },
+  "nonce": "yBsHNrH5llC-GCd7Pc0DVBwGz_IEKnXe223DbR1T6NE",
+  "rubric_id": null,
+  "schema": "peaches.floor.stamp/1",
+  "signature": {
+    "suite": "Ed25519",
+    "value": "prGGPiaTOYL3ApKeUYJhfRJFs4eldngeC32ODwXRbu1cFmJcEI7S55PMYDoDWNAbUX7dz2VXIqVqNWE71V_hBg"
+  },
+  "stamp_id": "peaches:stamp:v1:2f6f725582a9678c818f3f5902065f945faa9a920073badd9167fbff6d77d889"
+}
