@@ -1,0 +1,155 @@
+{
+  "boundary": "The proof starts from row masks. Price interpretation, label identity and conversion to masks require separate inspection. Selecting the first representative of a group is a reader convention.",
+  "decision": "overcount",
+  "distinct": 4,
+  "format": "overcount/1",
+  "groups": [
+    {
+      "mask": 10,
+      "occurrences": 1
+    },
+    {
+      "mask": 13,
+      "occurrences": 2
+    },
+    {
+      "mask": 20,
+      "occurrences": 2
+    },
+    {
+      "mask": 24,
+      "occurrences": 2
+    }
+  ],
+  "indexing": "Masks put the first rival at bit zero. Paths name rivals from 1, excluding the broad quote. Selection IDs start at zero. Full item selections follow increasing item masks.",
+  "kit_sha256": {
+    "certify.py": "e72d142a252f744feeca271386b44b70c08d9183b6138f3568b03286388dc222",
+    "check.py": "6004b280c3d768371f02ed8195c32d62a36a01949d750611bd70c6badd2ae673",
+    "common/AllPairs.terms": "26e273a0e89acab80b1b6f412b15000957d9705bfe50d38d518ea5d6edde25ea",
+    "common/BeforeGroups.terms": "85dbbee27b9fa1729c153572f2b3bb962dae6cb30ea2757561c27a4906fbb4e1",
+    "common/DecisionTime.terms": "01152bfbbe7e8969e96637349a753ede743f20a85262573a39af5d20a16c3534",
+    "common/EveryQuote.terms": "c7f19180e9bfcc5bbbd2174c2de6c564678fb5cd4e952a46f5f051e05b7df8f9",
+    "common/LineItems.terms": "773031105d8a2dff7c4317c612ced0b5439c3c1ce141cf8aad0839d97a3c2391",
+    "common/OmissionClock.terms": "46e39d0a6b4ccf48b66f5ea5ee128e5eb10fbc56d3ddc0d481b281c691d1712a",
+    "common/Overcount.terms": "8c0018d4a3e66f00365eacea202942072cf29f9cac6594b563ceeab320cea3ce",
+    "common/RuleBook.terms": "cc734bb5cf83d9997bb141d76577fcc0e6c2e8b2eae762c74df7e1b8a1bd9335",
+    "common/RunNames.terms": "76fbcbcffc094a97c39fb96387e80817e13ab3aa45f7f114d8d08ff03c9dd9c5",
+    "common/SameScore.terms": "050db522d5bc3c8fd6a0758b9e0b10aebe8a2567a5d4c204b440d61ce439f027",
+    "common/Vocabulary.txt": "b1b3d8d86eac27d8766605dac00981a016aafe991ad902c1fb197217501b62c6",
+    "crosscheck.py": "31f991c4506e793a315a2561692707d0d814ef481a6312a507f7a383fcbc60f8",
+    "lean/Overcount.lean": "99b7f48f8790ff7cc130f477ec6c0667ccbbaf1159bc3c45c958eab7ec38746b",
+    "lean/lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+    "lean/pinned/AllPairs.lean": "9d979adc9187c6da47c3e1e8aa67ca07670f30d4b82d27198eb2b8f9c40f2296",
+    "lean/pinned/BeforeGroups.lean": "389a0b2e1ff7354066bc03705fdb120d95ccf19beb0a8c8ccbf67cc4bc5ff217",
+    "lean/pinned/DecisionTime.lean": "130117c0c6764b22f41b63caedfe96cf80c90671380947bc31a5c15c2f112e68",
+    "lean/pinned/EveryQuote.lean": "5f88191d8adbe45277028519ae2c259447cd300d46c5d925887f448db9bf95ec",
+    "lean/pinned/LineItems.lean": "0a109b74bb7ca217ab6baba10a50149028c321ee3d703f303484fa6876f22b40",
+    "lean/pinned/OmissionClock.lean": "2ed9e53aa3f63df443f48e54db1be04c1aa2f910c319c1d499abcdda8bf3409f",
+    "lean/pinned/RuleBook.lean": "32e57a941759014756e26717e9d758fb6d98dbb57a03672a13d50ef23838fe02",
+    "lean/pinned/RunNames.lean": "2aeaa77897aa11253b45479a15c710ae7315557c55d41d07004353a3393c7aea",
+    "lean/pinned/SameScore.lean": "98ebbef65db881aabe569f5703eaa91c5e0d776cf648e050a4301ea49d3beb50",
+    "lean/pinned/TwoReadings.lean": "84e5ba93c78301e44e8d2221fc2949920d8da2375e0db2437b73e9419d6af32d",
+    "proof/Reader.lean": "a1d56b756373ccddfd73755bde24520da12b0ae423dcccbe05f458169fd984d7",
+    "proof/Reader.v": "3a7dc84c406df5b7bf5dfd14c4864fa91e1c01176691f876b9848eb9dcbc1d78",
+    "rocq/Overcount.v": "92b3857ce3d469bddf4d6c0b5467a7000d12f367c1819526ce3a3ac2eb68060d",
+    "rocq/pinned/AllPairs.v": "eab04430b5f24a36e1ddac49534afc8f5974ca63aba5a0787ff5b8d9c5c62c65",
+    "rocq/pinned/BeforeGroups.v": "2f6fd426b60e13ba0cd9059327ad762167b62b6e3b2ec25d94c263b37672d46b",
+    "rocq/pinned/DecisionTime.v": "7ee57f420891f7eec03b8e6acb60983c8e577176249b056ee983b61a60b7fbf4",
+    "rocq/pinned/EveryQuote.v": "072db608a076a839c21428720198e3e0a82597d20c35dca443a79ce01a3f3e01",
+    "rocq/pinned/LineItems.v": "929f4654c1d2df134a799dcca7acfd46de45fc8b8c713a2572e5d6f81227776c",
+    "rocq/pinned/OmissionClock.v": "928d40f3efccb1e6ed804ac474cb1cbaff6181d8553c365ef707b631be14b4b8",
+    "rocq/pinned/RuleBook.v": "f54ad3e521f73194ab82dec45a3f79452d2f9a5ef960e433329bc6f0a9b09390",
+    "rocq/pinned/RunNames.v": "8a985693ad71d136aec812e5320998d0c99aa0b88122e7f1f2e95c231d05cbb2",
+    "rocq/pinned/SameScore.v": "3c253db04df74f3046175659d29ed3cdb2572b332c61b5826cb8490cf9d7281e",
+    "rust/book.rs": "637a08001ad5c1840383154abb72cc3a58ec250b32bb1df6c325e73c5135591c",
+    "rust/copies.rs": "48af09247062b7dd9eb976f036fd37f32a147b46bd9310e9e7a7440d1b114e89",
+    "rust/groups.rs": "8fae0fca64fbb2fd00258259cce201e249db0f3f7836572d105ff824a66250a7",
+    "verify.py": "ca064a6815eba1254fd684d31afaea74e25a7f0cdc7884d5d7e7192db422c3ee"
+  },
+  "nonminimal": 29,
+  "pairs": [
+    [
+      0,
+      12
+    ],
+    [
+      29,
+      27
+    ]
+  ],
+  "paths": [
+    {
+      "id": 0,
+      "mask": 15,
+      "multiplicity": 1,
+      "path": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "reduced": 10,
+      "representative": 18
+    },
+    {
+      "id": 12,
+      "mask": 14,
+      "multiplicity": 1,
+      "path": [
+        2,
+        3,
+        2,
+        4
+      ],
+      "reduced": 10,
+      "representative": 18
+    },
+    {
+      "id": 29,
+      "mask": 20,
+      "multiplicity": 2,
+      "path": [
+        5,
+        3,
+        5,
+        5
+      ],
+      "reduced": 20,
+      "representative": 27
+    },
+    {
+      "id": 27,
+      "mask": 20,
+      "multiplicity": 2,
+      "path": [
+        5,
+        3,
+        3,
+        5
+      ],
+      "reduced": 20,
+      "representative": 27
+    }
+  ],
+  "proof_sha256": {
+    "Invoice.lean": "588db7f300ecd7fbb56ef32ee1a1eb2a376450feb416bca8c4a8d4007f47797b",
+    "Invoice.v": "980b73952b747f5c8593acd2173beb2536f7b7950e4105f4d4321bcc3082838c"
+  },
+  "proved": "Product, distinct minimal groups, per-group multiplicities, disjoint assignment, repeat and surplus arithmetic. The recorded path numbers, choices and named sets agree. Every highlighted pair has distinct numbers and the specified containment.",
+  "repeat": 3,
+  "request": "audit 5 19 12 22 24",
+  "response": "36 4 3 29 | fork 1 3 2 1 0 12 15 14",
+  "rivals": 5,
+  "row_masks": [
+    19,
+    12,
+    22,
+    24
+  ],
+  "selected": 29,
+  "total": 36,
+  "visible_source": {
+    "cap": 1,
+    "sha256": "8193dce38c02a29620ab337e06673ee8fa9e0eae93cb259dc794c31a7457839f"
+  }
+}
