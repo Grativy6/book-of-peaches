@@ -25,6 +25,10 @@ The two signatures preserve what the reviewers said. The source paths tell us wh
 
 Two experiments return the same eight numbers, down to the last square of **765**. [Verify both declarations](vectors/which-question/README.md) to see which question each one names. The records share a single synthetic issuer and grant no permissions.
 
+## Did I receive the choice I requested?
+
+Two valid test stamps say **C or E**. One names choice 27. The other names choice 29. [Compare the declarations](vectors/one-line-twice/README.md) and see which question needs the history behind the answer.
+
 ## Can a tiny writer beat a letter counter?
 
 [Train a small local model from scratch](vectors/local-training/README.md) with Python alone. Use the [blank run card](vectors/local-training/RUN-CARD.md) to record what you want to learn before training. Then compare the chosen model with a baseline and check exactly which plan the synthetic issuer signed.
